@@ -1,0 +1,10 @@
+*.csv
+*.zip
+*.log
+*.pkz
+*.svg
+data/
+__pycache__/
+checkpoints/
+logs/
+archive/
